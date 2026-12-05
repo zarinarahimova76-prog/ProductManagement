@@ -1,0 +1,22 @@
+
+# .NET build files
+bin/
+obj/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+
+# User-specific files
+*.user
+*.suo
+
+# Secrets and environment variables
+secrets.json
+.env
+.env.*
+
+# macOS
+.DS_Store
+ProductManagement.Api/appsettings.Development.json
